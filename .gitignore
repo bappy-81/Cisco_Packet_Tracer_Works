@@ -1,0 +1,11 @@
+# OS & Explorer metadata
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.DS_Store
+
+# Temporary & editor folders
+*.tmp
+*.bak
+.vscode/
+.idea/
