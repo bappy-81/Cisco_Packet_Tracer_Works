@@ -34,4 +34,4 @@ Hands-on **Cisco Packet Tracer** (`.pkt`) network simulations and lab implementa
 
 ## Author
 
-- **Md. Lemon Islam Bappy** — Dept. of CSE, BAUST (Level 3, Term II)
+- **Md. Lemon Islam Bappy** — Dept. of CSE, BAUST,Saidpur
